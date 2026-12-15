@@ -1,0 +1,69 @@
+trip_id,year,start_month,countries,duration_days,stay_type,trip_type,photos,confidence
+2016-01,2016,2016-07,United States,16,Trip,Unknown,1005,Low
+2016-02,2016,2016-10,United Kingdom,6,Trip,Unknown,55,High
+2016-03,2016,2016-11,United Kingdom,2,Trip,Unknown,41,Medium
+2016-04,2016,2016-12,"United Kingdom, Belgium",6,Trip,Unknown,214,Low
+2017-01,2017,2017-01,United Kingdom,1,Trip,Unknown,28,Medium
+2017-02,2017,2017-01,United Kingdom,3,Trip,Unknown,29,Low
+2017-03,2017,2017-03,"United Kingdom, Jamaica",20,Trip,Unknown,394,Medium
+2017-04,2017,2017-05,Belgium,2,Trip,Unknown,159,High
+2017-05,2017,2017-06,Luxembourg,1,Trip,Unknown,25,Medium
+2017-06,2017,2017-06,"Belgium, Italy",4,Trip,Unknown,287,Medium
+2017-07,2017,2017-07,"Ireland, United Kingdom",9,Trip,Unknown,234,Medium
+2017-08,2017,2017-08,United Kingdom,4,Trip,Unknown,105,Medium
+2017-09,2017,2017-10,United Kingdom,3,Trip,Unknown,22,High
+2017-10,2017,2017-11,Germany,1,Trip,Unknown,96,Medium
+2017-11,2017,2017-12,"United Kingdom, Jamaica",30,Extended stay,Unknown,481,Low
+2018-01,2018,2018-03,Netherlands,2,Trip,Unknown,41,Medium
+2018-02,2018,2018-04,United Kingdom,4,Trip,Unknown,37,Medium
+2018-03,2018,2018-04,"France, United Kingdom, Belgium",4,Trip,Unknown,49,High
+2018-04,2018,2018-05,"Belgium, Denmark",4,Trip,Unknown,155,High
+2018-05,2018,2018-05,"United Kingdom, Belgium, France",9,Trip,Unknown,414,Medium
+2018-06,2018,2018-05,"United Kingdom, Japan",11,Trip,Unknown,783,High
+2018-07,2018,2018-06,United Kingdom,8,Trip,Unknown,40,Medium
+2018-08,2018,2018-07,Netherlands,4,Trip,Unknown,134,Medium
+2018-09,2018,2018-08,Thailand,7,Trip,Unknown,818,High
+2018-10,2018,2018-09,Antigua and Barbuda,24,Trip,Unknown,1008,Medium
+2019-01,2019,2019-02,Jamaica,12,Trip,Family,368,High
+2019-02,2019,2019-03,United Kingdom,3,Trip,Friends,136,High
+2019-03,2019,2019-05,United Kingdom,5,Trip,Friends,745,High
+2019-04,2019,2019-05,United Kingdom,3,Trip,Family,100,High
+2019-05,2019,2019-06,United Kingdom,2,Trip,Friends,55,High
+2019-06,2019,2019-06,Netherlands,4,Trip,Unknown,74,High
+2019-07,2019,2019-08,India,11,Trip,Friends,3333,High
+2020-01,2020,2020-01,Dominican Republic,8,Trip,Unknown,505,High
+2020-02,2020,2020-10,Barbados,22,Trip,Unknown,661,Medium
+2021-01,2021,2021-08,United Kingdom,4,Trip,Unknown,75,High
+2021-02,2021,2021-11,Barbados,121,Extended stay,Unknown,5267,Medium
+2022-01,2022,2022-06,United Kingdom,3,Trip,Unknown,173,High
+2022-02,2022,2022-06,United Kingdom,3,Trip,Unknown,236,High
+2022-03,2022,2022-07,United Kingdom,3,Trip,Unknown,273,High
+2022-04,2022,2022-08,United Kingdom,3,Trip,Unknown,165,High
+2022-05,2022,2022-08,"Netherlands, Portugal, Belgium, France",22,Trip,Unknown,3001,Medium
+2022-06,2022,2022-09,United Kingdom,4,Trip,Unknown,213,High
+2022-07,2022,2022-10,"Aruba, Netherlands",27,Trip,Unknown,2262,High
+2022-08,2022,2022-11,South Africa,11,Trip,Unknown,2538,High
+2022-09,2022,2022-12,"United States, France, South Africa",76,Extended stay,Unknown,7364,High
+2023-01,2023,2023-04,United Kingdom,2,Trip,Unknown,109,Medium
+2023-02,2023,2023-05,Barbados,33,Extended stay,Unknown,1838,High
+2023-03,2023,2023-09,Jamaica,16,Trip,Unknown,1078,High
+2023-04,2023,2023-11,"United States, Mexico",101,Extended stay,Solo,6892,High
+2024-01,2024,2024-04,"United Kingdom, Barbados",21,Trip,Unknown,1078,High
+2024-02,2024,2024-06,Portugal,14,Trip,Unknown,2188,High
+2024-03,2024,2024-08,United Kingdom,3,Trip,Unknown,197,High
+2024-04,2024,2024-09,United States,11,Trip,Unknown,805,High
+2024-05,2024,2024-11,Jamaica,8,Trip,Unknown,347,High
+2024-06,2024,2024-12,Barbados,37,Extended stay,Unknown,1619,High
+2025-01,2025,2025-04,France,2,Trip,Unknown,238,High
+2025-02,2025,2025-04,United Kingdom,2,Trip,Unknown,45,High
+2025-03,2025,2025-05,United Kingdom,5,Trip,Unknown,1044,High
+2025-04,2025,2025-06,Netherlands,4,Trip,Unknown,406,High
+2025-05,2025,2025-07,"Italy, Switzerland",7,Trip,Friends,1080,High
+2025-06,2025,2025-08,United Kingdom,2,Trip,Unknown,190,High
+2025-07,2025,2025-08,"Barbados, Saint Lucia, Guadeloupe, Grenada, Trinidad and Tobago, Saint Vincent and the Grenadines",111,Extended stay,Family,5511,High
+2025-08,2025,2025-12,"Ethiopia, Nigeria",14,Trip,Unknown,927,High
+2026-01,2026,2026-03,"China, Japan, Singapore, Australia, Mexico, United States",71,Extended stay,Solo,10477,High
+2026-02,2026,2026-06,France,6,Trip,Unknown,1090,High
+2026-03,2026,2026-07,Greece,9,Trip,Unknown,755,High
+2026-04,2026,2026-08,United Kingdom,2,Trip,Unknown,89,High
+2026-05,2026,2026-08,Cape Verde,10,Trip,Unknown,851,High

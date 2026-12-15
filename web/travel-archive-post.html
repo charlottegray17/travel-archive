@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Travel Archive (blog block)</title>
+<!-- The live version of this block runs inside a WordPress "Custom HTML" block on
+     https://shesupandaway.com/the-travel-archive/ . All CSS is scoped to .sua-tp so it
+     can't leak into the theme. No scripts, no tracking. -->
+<style>body{margin:0;padding:32px 16px;background:#fff}</style>
+</head>
+<body>
+<div class="sua-tp">
+<style>
+.sua-tp{--ink:#241B3A;--muted:#6B6280;--line:#E6E0F2;--purple:#7628EE;--pink:#E0388C;--lilac:#F3EEFF;--teal:#2F9E87;--orange:#E88C42;
+  font-family:"Century Gothic","Avenir Next","Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.6;font-size:17px;max-width:880px;margin:0 auto}
+.sua-tp *{box-sizing:border-box}
+.sua-tp img{display:block;width:100%;height:auto;border-radius:18px}
+.sua-tp h2{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--purple);margin:0 0 12px;font-weight:700}
+.sua-tp p{margin:0 0 14px}
+.sua-tp .lede{font-size:21px;line-height:1.5;margin:26px 0 24px}
+.sua-tp .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 34px}
+.sua-tp .stat{background:var(--lilac);border-radius:16px;padding:16px 18px}
+.sua-tp .stat b{display:block;font-size:34px;line-height:1;color:var(--purple)}
+.sua-tp .stat:nth-child(2) b{color:var(--pink)}.sua-tp .stat:nth-child(3) b{color:var(--teal)}.sua-tp .stat:nth-child(4) b{color:var(--orange)}
+.sua-tp .stat span{display:block;font-size:14px;color:var(--muted);margin-top:6px}
+.sua-tp .cols{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:0 0 34px}
+.sua-tp ol,.sua-tp ul{margin:0;padding-left:20px}
+.sua-tp li{margin:0 0 9px}
+.sua-tp .card{border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:0 0 34px}
+.sua-tp .two{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:center;margin:0 0 34px}
+.sua-tp .note{font-size:14px;color:var(--muted);margin-top:10px}
+.sua-tp .foot{border-top:2px solid var(--line);padding-top:18px;font-size:15px;color:var(--muted)}
+.sua-tp .wrap{background:var(--lilac);border-radius:18px;padding:22px 22px 24px}
+.sua-tp .wh{font-size:12px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--purple);margin:0 0 14px}
+.sua-tp .wg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.sua-tp .wt{background:#fff;border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:14px 16px}
+.sua-tp .wt b{display:block;font-size:34px;line-height:1;font-weight:800;color:var(--c)}
+.sua-tp .wt span{display:block;font-size:14px;color:var(--muted);margin-top:6px}
+.sua-tp .chart{background:#FAF8FF;border:1px solid var(--line);border-radius:18px;padding:20px 18px 18px}
+.sua-tp .ct{font-weight:800;font-size:18px;line-height:1.3;margin:0 0 4px}
+.sua-tp .cs{font-size:13px;line-height:1.5;color:var(--muted);margin:0}
+.sua-tp .lg{white-space:nowrap}.sua-tp .lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 4px 0 10px}.sua-tp .lg i:first-child{margin-left:0}
+.sua-tp .bars{display:flex;align-items:flex-end;gap:6px;height:190px;margin:34px 0 30px;border-bottom:1px solid var(--line)}
+.sua-tp .bc{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.sua-tp .bs{display:flex;flex-direction:column;position:relative;border-radius:4px 4px 0 0}
+.sua-tp .bs em{position:absolute;top:-21px;left:0;right:0;text-align:center;font-style:normal;font-weight:700;font-size:13px;line-height:1.3}
+.sua-tp .bs i{display:block;min-height:0}
+.sua-tp .br{background:var(--pink);border-radius:4px 4px 0 0}
+.sua-tp .bf{background:var(--purple)}
+.sua-tp .br[style="flex:0"]+.bf{border-radius:4px 4px 0 0}
+.sua-tp .bc>span{position:absolute;bottom:-22px;left:-6px;right:-6px;text-align:center;font-size:11px;line-height:1.3;color:var(--muted)}
+@media (max-width:640px){.sua-tp{font-size:16px}.sua-tp .stats{grid-template-columns:1fr 1fr}.sua-tp .cols,.sua-tp .two{grid-template-columns:1fr}.sua-tp .lede{font-size:19px}.sua-tp .wg{grid-template-columns:1fr 1fr}.sua-tp .bc>span{font-size:9px}}
+</style>
+
+<img decoding="async" src="../docs/images/hero.jpg" alt="The Travel Archive: eleven years of trips rebuilt from photo metadata.">
+
+<p class="lede">I wanted to see my whole travel history in one place, without trawling through years of camera roll. So I rebuilt it from the dates and locations my photos already carry, and turned it into a living spreadsheet that I can write from.</p>
+
+<div class="stats">
+  <div class="stat"><b>68</b><span>trips and extended stays, 2016 to 2026</span></div>
+  <div class="stat"><b>33</b><span>countries abroad (34 with the UK)</span></div>
+  <div class="stat"><b>968</b><span>days spent abroad</span></div>
+  <div class="stat"><b>179</b><span>cities and places</span></div>
+</div>
+
+<div class="cols">
+  <div>
+    <h2>How it works</h2>
+    <ol>
+      <li><b>Read the metadata, not the pictures.</b> Photo dates and GPS locations are pulled from my Apple Photos library on my Mac.</li>
+      <li><b>Find the gaps.</b> Runs of photos away from home become trips. Days with no evidence stay &ldquo;unknown&rdquo; rather than being guessed.</li>
+      <li><b>Pilot first.</b> I tested on 2019, answered the questions it raised, then ran every year from 2016.</li>
+      <li><b>Confirm in my own words.</b> A Questions tab asks about anything unclear, and my answers go straight into the trip notes.</li>
+    </ol>
+  </div>
+  <div>
+    <h2>The ground rules</h2>
+    <ul>
+      <li>The original photos and the Photos library are never touched.</li>
+      <li>Nothing is uploaded: the library stays on my Mac.</li>
+      <li>No invented dates, places or memories. If the evidence is thin, it says so.</li>
+      <li>Not having photos from somewhere doesn&rsquo;t mean I was in London.</li>
+      <li>The sheet supports my writing; the stories stay mine.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="wrap" role="img" aria-label="Travel Wrapped dashboard tiles: 60 trips, 33 countries abroad, 179 places visited, 968 days abroad, 8 extended stays, 580 days in extended stays."><p class="wh">Travel Wrapped &middot; All time</p><div class="wg"><div class="wt" style="--c:#7628EE"><b>60</b><span>trips</span></div><div class="wt" style="--c:#E0388C"><b>33</b><span>countries abroad</span></div><div class="wt" style="--c:#E88C42"><b>179</b><span>places visited</span></div><div class="wt" style="--c:#2F9E87"><b>968</b><span>days abroad</span></div><div class="wt" style="--c:#5865E0"><b>8</b><span>extended stays</span></div><div class="wt" style="--c:#7628EE"><b>580</b><span>days in extended stays</span></div></div></div>
+<p class="note" style="margin-bottom:34px">The front page of the sheet is a &ldquo;Travel Wrapped&rdquo; dashboard, a year-in-review you can switch between all time and any single year.</p>
+
+<div class="card">
+  <h2>Decisions I had to make</h2>
+  <ul>
+    <li><b>Home moves.</b> London is home by default, but I lived in Maastricht from 2016 to 2018 and in Barbados for part of 2021. A &ldquo;trip&rdquo; is measured from wherever home was at the time, so London counted as a trip while I lived in the Netherlands.</li>
+    <li><b>Extended stays.</b> Anything 28 days or longer is an extended stay, not a holiday: eight so far, 580 days between them. They still count as days abroad, because I was away.</li>
+    <li><b>What counts as a country.</b> Every place I&rsquo;ve set foot in counts, territories included, so Aruba and Guadeloupe are on the list. Martinique isn&rsquo;t, because I never went ashore.</li>
+    <li><b>Layovers and flyovers.</b> A country needs at least five located photos to count. A few shots from a plane window don&rsquo;t make a visit, so one stray Algeria entry was removed.</li>
+  </ul>
+</div>
+
+<div class="two">
+  <div class="chart" role="img" aria-label="Bar chart of countries visited abroad each year from 2016 to 2026, split into first visits and returning visits. 2025 is the highest at 12."><p class="ct">Countries abroad, year by year</p><p class="cs">The purple part of each bar is countries that were new to the archive.<br><span class="lg"><i style="background:#7628EE"></i>first visit <i style="background:#E0388C"></i>returning</span></p><div class="bars"><div class="bc"><div class="bs" style="height:16.7%"><em>2</em><i class="br" style="flex:0"></i><i class="bf" style="flex:2"></i></div><span>2016</span></div><div class="bc"><div class="bs" style="height:50.0%"><em>6</em><i class="br" style="flex:1"></i><i class="bf" style="flex:5"></i></div><span>2017</span></div><div class="bc"><div class="bs" style="height:58.3%"><em>7</em><i class="br" style="flex:1"></i><i class="bf" style="flex:6"></i></div><span>2018</span></div><div class="bc"><div class="bs" style="height:25.0%"><em>3</em><i class="br" style="flex:2"></i><i class="bf" style="flex:1"></i></div><span>2019</span></div><div class="bc"><div class="bs" style="height:16.7%"><em>2</em><i class="br" style="flex:0"></i><i class="bf" style="flex:2"></i></div><span>2020</span></div><div class="bc"><div class="bs" style="height:8.3%"><em>1</em><i class="br" style="flex:1"></i><i class="bf" style="flex:0"></i></div><span>2021</span></div><div class="bc"><div class="bs" style="height:58.3%"><em>7</em><i class="br" style="flex:4"></i><i class="bf" style="flex:3"></i></div><span>2022</span></div><div class="bc"><div class="bs" style="height:33.3%"><em>4</em><i class="br" style="flex:3"></i><i class="bf" style="flex:1"></i></div><span>2023</span></div><div class="bc"><div class="bs" style="height:33.3%"><em>4</em><i class="br" style="flex:4"></i><i class="bf" style="flex:0"></i></div><span>2024</span></div><div class="bc"><div class="bs" style="height:100.0%"><em>12</em><i class="br" style="flex:4"></i><i class="bf" style="flex:8"></i></div><span>2025</span></div><div class="bc"><div class="bs" style="height:58.3%"><em>7</em><i class="br" style="flex:4"></i><i class="bf" style="flex:3"></i></div><span>2026</span></div></div><p class="cs">Malta and Spain count in my total of 33, but they aren&rsquo;t in any year here because my photos didn&rsquo;t place them.</p></div>
+  <div>
+    <h2>What the data says</h2>
+    <ul>
+      <li>2025 was the biggest year for variety: 12 countries abroad, 8 of them new.</li>
+      <li>Belgium is my most visited country at 7 times, mostly because I was passing through it from Maastricht.</li>
+      <li>Netherlands, France and Barbados follow with 6 visits each.</li>
+      <li>About 16% of the world&rsquo;s countries so far.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="card" style="background:var(--lilac);border-color:transparent">
+  <h2>A bug worth admitting to</h2>
+  <p style="margin:0">My first country count said 29. Then I found the sheet only read the first three countries of each trip, which pushed it to 35. Taking out territories and a flyover brought it to 31. Then I checked it against my own A to Z list. I don&rsquo;t think of places as territories, so Aruba and Guadeloupe went back in, and Malta and Spain, which my photos had missed, went on. That makes 33 abroad, 34 with the UK. That&rsquo;s the argument for checking the numbers against the trips themselves.</p>
+</div>
+
+<div class="card">
+  <h2>What it&rsquo;s for</h2>
+  <p>A Blog Ideas tab turns trips into post prompts, with a status for each: idea, planning, drafted, published. A companion world map highlights every visited country, and clicking one lists its cities, years and trips. The data stays export-friendly so it can feed the homepage of this blog later.</p>
+  <p style="margin:0">Next up: choosing which trips to write about first.</p>
+</div>
+
+<p class="foot">Built from Apple Photos metadata, kept in Google Sheets, and put together with Claude. Dates and trip lengths come from what the photos suggest, so treat them as a good guide rather than a passport stamp.</p>
+</div>
+</body>
+</html>
